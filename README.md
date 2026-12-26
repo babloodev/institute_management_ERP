@@ -204,8 +204,9 @@ The build is a fully static export (`output: 'export'`) — deploy `out/` to any
 
 | Layer | Choice |
 |---|---|
-| Framework | Next.js 14 (App Router, static export) |
+| Framework | Next.js 16 (App Router, static export) |
 | Language | TypeScript (strict) |
+| UI library | React 19 |
 | Styling | Tailwind CSS 3 with a DHiS brand palette |
 | Icons | lucide-react |
 | Charts | Hand-written SVG — no charting dependency |
